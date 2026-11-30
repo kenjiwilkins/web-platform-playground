@@ -1,0 +1,38 @@
+<h1>dialog の中の autofocus</h1>
+<p id="support"></p>
+
+<p>
+  <button id="open-none" type="button">autofocus なし</button>
+  <button id="open-input" type="button">入力欄に autofocus</button>
+  <button id="open-cancel" type="button">キャンセルに autofocus</button>
+  <button id="open-show" type="button">show()（非モーダル）</button>
+</p>
+
+<dialog id="d-none">
+  <p>autofocus なしのダイアログ</p>
+  <input id="none-input" placeholder="入力欄" />
+  <form method="dialog"><button id="none-close">閉じる</button></form>
+</dialog>
+
+<dialog id="d-input">
+  <p>入力欄に autofocus があるダイアログ</p>
+  <button id="input-first" type="button">先頭のボタン</button>
+  <input id="input-target" autofocus placeholder="ここにフォーカス" />
+  <form method="dialog"><button id="input-close">閉じる</button></form>
+</dialog>
+
+<dialog id="d-cancel">
+  <p>本当に削除しますか？</p>
+  <form method="dialog">
+    <button id="cancel-ok" value="ok">削除する</button>
+    <button id="cancel-cancel" value="cancel" autofocus>キャンセル</button>
+  </form>
+</dialog>
+
+<dialog id="d-show">
+  <p>show() で開く非モーダルなダイアログ</p>
+  <input id="show-target" autofocus placeholder="autofocus" />
+  <form method="dialog"><button id="show-close">閉じる</button></form>
+</dialog>
+
+<pre id="log"></pre>

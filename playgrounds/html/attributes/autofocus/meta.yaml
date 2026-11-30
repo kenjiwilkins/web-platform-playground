@@ -1,0 +1,10 @@
+title: autofocus
+summary: ページ読み込み時に、その要素へフォーカスを移す属性。複数あると最初の 1 つだけが効く。
+mdn: Web/HTML/Reference/Global_attributes/autofocus
+spec: https://html.spec.whatwg.org/multipage/interaction.html#the-autofocus-attribute
+webFeature: autofocus
+bcd: html.global_attributes.autofocus
+detect: "'autofocus' in document.createElement('input')"
+tags: [focus, forms, attributes]
+added: 2026-11-18
+variants: [basic, dialog]
