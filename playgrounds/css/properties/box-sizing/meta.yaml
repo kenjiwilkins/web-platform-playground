@@ -1,0 +1,9 @@
+title: box-sizing
+summary: width / height が、内容だけの大きさ（content-box、初期値）なのか、padding と border を含む大きさ（border-box）なのかを切り替える。
+mdn: Web/CSS/Reference/Properties/box-sizing
+spec: https://drafts.csswg.org/css-sizing-3/#propdef-box-sizing
+webFeature: box-sizing
+bcd: css.properties.box-sizing
+detect: CSS.supports('box-sizing', 'border-box')
+tags: [layout, box-model, sizing]
+added: 2026-11-30
