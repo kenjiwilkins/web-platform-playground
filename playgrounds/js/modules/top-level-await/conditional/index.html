@@ -1,0 +1,19 @@
+<h1>条件に応じて、読み込むモジュールを選ぶ</h1>
+<p id="support">未対応: この行が変わらなければ、top-level await を解釈できていません</p>
+<p>
+  <label for="lang">言語</label>
+  <select id="lang" disabled>
+    <option value="ja">日本語</option>
+    <option value="en">English</option>
+    <option value="fr">Français</option>
+    <option value="de">Deutsch（言語ファイルなし）</option>
+  </select>
+</p>
+<!-- main.js が await している間も見えるように、読み込み中の表示は HTML に最初から書いておく -->
+<p id="status" role="status" class="busy">
+  <span class="spinner" aria-hidden="true"></span>
+  <span id="status-text">読み込み中…</span>
+</p>
+<p id="greeting"></p>
+
+<pre id="log"></pre>
