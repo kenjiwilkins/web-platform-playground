@@ -1,0 +1,16 @@
+<h1>autofocus は「要素が追加されたときにフォーカスする」</h1>
+<p id="support"></p>
+
+<p><button id="open" type="button">フォームを開く</button></p>
+
+<div id="slot"></div>
+
+<template id="tpl">
+  <form onsubmit="return false">
+    <input id="first" autofocus placeholder="1番目（autofocus）" />
+    <input id="second" autofocus placeholder="2番目（autofocus）" />
+    <input id="plain" placeholder="autofocus なし" />
+  </form>
+</template>
+
+<pre id="log"></pre>

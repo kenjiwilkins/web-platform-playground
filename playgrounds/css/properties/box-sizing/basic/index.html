@@ -1,0 +1,38 @@
+<h1>box-sizing は width に何を含めるか</h1>
+<p id="support"></p>
+
+<h2>1. 同じ width: 200px; padding: 20px; border: 10px</h2>
+<div class="ruler">200px</div>
+<div class="box content" id="content">content-box（初期値）</div>
+<div class="box border" id="border">border-box</div>
+
+<h2>2. 幅 50% を 2 つ並べる</h2>
+<div class="row content-row" id="row-content"><div>左</div><div>右</div></div>
+<div class="row border-row" id="row-border"><div>左</div><div>右</div></div>
+
+<h2>3. フォーム部品の初期値と、width: 200px にした幅</h2>
+<div id="controls">
+  <input type="text" value="text">
+  <input type="search" value="search">
+  <input type="submit" value="submit">
+  <button>button</button>
+  <select><option>select</option></select>
+  <textarea>textarea</textarea>
+</div>
+
+<h2>4. 親が border-box でも、子には引き継がれない</h2>
+<div class="parent"><div class="child" id="child">子</div></div>
+
+<h2>5. padding と border が width より大きい（width: 20px）</h2>
+<div class="tiny" id="tiny"></div>
+
+<h2>6. min-width / max-width も同じ基準になる</h2>
+<div class="limit content" id="max-content">content-box, max-width: 150px</div>
+<div class="limit border" id="max-border">border-box, max-width: 150px</div>
+
+<h2>7. 高さを固定して、文字を大きくする（height: 48px; padding: 12px）</h2>
+<div class="fixed content" id="fix-content">文字</div>
+<div class="fixed border" id="fix-border">文字</div>
+<p><button id="enlarge">文字を 2 倍にする</button></p>
+
+<pre id="log"></pre>

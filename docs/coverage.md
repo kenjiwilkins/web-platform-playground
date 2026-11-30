@@ -2,16 +2,16 @@
 
 > `pnpm coverage` が生成するファイルです。手で編集しないでください。
 
-- 更新日: 2026-11-17
+- 更新日: 2026-11-30
 - 基準: web-features 3.46.0（廃止予定の機能と、HTML/CSS/JS/Web API 以外は集計から除く）
-- Playground: 15 件（web-features に紐づく機能: 15 件）
+- Playground: 17 件（web-features に紐づく機能: 17 件）
 
 ## カテゴリ別
 
 | カテゴリ | 追加済み | 全機能 | 割合 |
 | --- | ---: | ---: | ---: |
-| HTML | 5 | 215 | 2% |
-| CSS | 7 | 432 | 2% |
+| HTML | 6 | 215 | 3% |
+| CSS | 8 | 432 | 2% |
 | JavaScript | 1 | 113 | 1% |
 | Web API | 2 | 340 | 1% |
 
@@ -21,7 +21,7 @@
 | --- | ---: | ---: | ---: |
 | Newly | 9 | 115 | 8% |
 | Limited | 1 | 360 | 0% |
-| Widely | 5 | 625 | 1% |
+| Widely | 7 | 625 | 1% |
 
 ## 追加済みの Playground
 
@@ -35,8 +35,10 @@
 | `css/properties/absolute-positioning` | `absolute-positioning` | Widely | 2026-11-16 |
 | `css/properties/anchor-name` | `anchor-positioning` | Limited | 2026-11-13 |
 | `css/properties/animation-timeline` | `scroll-driven-animations` | Newly | 2026-11-14 |
+| `css/properties/box-sizing` | `box-sizing` | Widely | 2026-11-30 |
 | `css/properties/overflow-anchor` | `overflow-anchor` | Newly | 2026-11-16 |
 | `css/values/revert-rule` | `revert-rule` | Newly | 2026-11-16 |
+| `html/attributes/autofocus` | `autofocus` | Widely | 2026-11-18 |
 | `html/custom-elements/scoped-registries` | `scoped-custom-element-registries` | Newly | 2026-11-15 |
 | `html/elements/a` | `a` | Widely | 2026-11-16 |
 | `html/elements/abbr` | `abbr` | Widely | 2026-11-17 |
@@ -70,4 +72,4 @@ Baseline Newly（新しい順）→ Limited → Widely の順。上から選ぶ�
 | `font-family-math` | Math font family | CSS | Newly | 2026-03-24 |
 | `highlight` | Custom highlights | CSS | Newly | 2026-03-24 |
 
-未追加は他に 1065 件。
+未追加は他に 1063 件。
