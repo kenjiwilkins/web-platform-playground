@@ -1,0 +1,11 @@
+title: Top-level await
+summary: モジュールの一番外側で await を使う。そのモジュールを import している側の実行は、Promise が解決するまで待たされる。
+mdn: Web/JavaScript/Reference/Operators/await
+spec: https://tc39.es/ecma262/multipage/ecmascript-language-scripts-and-modules.html#sec-modules
+webFeature: top-level-await
+bcd: javascript.operators.await.top_level
+# 構文の機能なので式では判定できない。main.js が先頭の await を通過できたかを見る
+detect: window.topLevelAwaitRan === true
+tags: [modules, async, promise, import]
+added: 2026-11-30
+variants: [basic, conditional]
